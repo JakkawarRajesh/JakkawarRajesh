@@ -1,34 +1,16 @@
-<img src="./rajesh-studio.png" width="100%" alt="Rajesh Jakkawar — Web developer and game maker. A pixel-art studio overlooking a lakeside city at sunset.">
+<a href="https://www.jrajesh.in/"><img width="100%" src="./jr-cover.svg" alt="J Rajesh — Senior Software Engineer and Full Stack Developer. Visit jrajesh.in"></a>
 
-## Selected projects
+<p align="center"><strong><a href="https://www.jrajesh.in/">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.jrajesh.in/#experience">Experience</a> &nbsp; · &nbsp; <a href="https://www.jrajesh.in/#projects">Client work</a> &nbsp; · &nbsp; <a href="https://www.jrajesh.in/#contact">Get in touch ↗</a></strong></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🚚 <a href="https://github.com/JakkawarRajesh/transport-tms">Transport TMS</a></h3>
-<p>Dispatchers can turn a lead into a trip, print a lorry receipt and track proof of delivery.</p>
-<sub>TypeScript · Next.js · MongoDB</sub>
-</td>
-<td width="50%" valign="top">
-<h3>🎬 <a href="https://github.com/JakkawarRajesh/history-video-studio">History Video Studio</a></h3>
-<p>A script and a few still images become a narrated MP4 with captions timed to each word.</p>
-<sub>TypeScript · Video automation</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🌱 <a href="https://github.com/JakkawarRajesh/bloom-bounce">Bloom Bounce</a></h3>
-<p>A garden puzzle game for Android and iOS. Explore 12 levels, the game assets and the code behind them.</p>
-<sub>Unity · C#</sub>
-</td>
-<td width="50%" valign="top">
-<h3>💻 <a href="https://github.com/JakkawarRajesh/Portfolio">Portfolio</a></h3>
-<p>A look behind the scenes of my personal website, from React components to responsive layouts.</p>
-<sub>JavaScript · React · Tailwind CSS</sub>
-</td>
-</tr>
-</table>
+I’m **Rajesh Jakkawar**, a Senior Software Engineer at **Brewcode Technologies**. I work on checkout and payments for e-commerce sites and build real-time web apps, including a tennis platform that streams live scores from multiple courts.
 
-### Open source
+<img width="100%" src="./jr-stack.svg" alt="TypeScript, React, Next.js, Node.js, MongoDB, Unity and C#">
 
-I’d love to collaborate on **TypeScript tools for creators** and **data-rich dashboards**. Found a bug in one of my projects? Open an issue with the steps to reproduce it and what you expected to happen.
+## Selected builds
+
+<p align="center">
+<a href="https://github.com/JakkawarRajesh/transport-tms"><img width="49%" src="./jr-dispatch.svg" alt="Transport TMS — dispatch trips, print receipts and track deliveries"></a> <a href="https://github.com/JakkawarRajesh/history-video-studio"><img width="49%" src="./jr-cinema.svg" alt="History Video Studio — turn a script and images into a narrated video"></a><br>
+<a href="https://github.com/JakkawarRajesh/bloom-bounce"><img width="49%" src="./jr-bloom.svg" alt="Bloom Bounce — a 12-level mobile garden puzzle built in Unity"></a> <a href="https://github.com/JakkawarRajesh/Portfolio"><img width="49%" src="./jr-web.svg" alt="Portfolio — React and Tailwind CSS source code"></a>
+</p>
+
+**Open source** · I’m looking to contribute to TypeScript tools for creators and real-time dashboards. [Have a project in mind?](https://www.jrajesh.in/#contact)
